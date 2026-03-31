@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.env
+# Optional: if the CSV is huge, we usually don't track it
+# data/netflix_titles.csv
